@@ -16,6 +16,7 @@ const skillData = [
       { name: 'Next.js', level: 'Expert', pct: 95 },
       { name: 'React.js', level: 'Expert', pct: 93 },
       { name: 'JavaScript (ES6+)', level: 'Expert', pct: 92 },
+      { name: 'TypeScript', level: 'Advanced', pct: 86 },
       { name: 'Tailwind CSS', level: 'Expert', pct: 91 },
       { name: 'Framer Motion', level: 'Advanced', pct: 85 },
       { name: 'Redux Toolkit', level: 'Advanced', pct: 84 },
@@ -30,7 +31,8 @@ const skillData = [
     icon: '⚙️',
     skills: [
       { name: 'Node.js & Express', level: 'Expert', pct: 93 },
-      { name: 'NestJS', level: 'Advanced', pct: 80 },
+      { name: 'NestJS', level: 'Advanced', pct: 87 },
+      { name: 'BullMQ / Redis Queues', level: 'Advanced', pct: 82 },
       { name: 'Python & Flask', level: 'Expert', pct: 90 },
       { name: 'REST APIs', level: 'Expert', pct: 94 },
       { name: 'JWT Auth & OAuth 2.0', level: 'Expert', pct: 90 },
@@ -48,11 +50,13 @@ const skillData = [
     skills: [
       { name: 'MongoDB & Atlas', level: 'Expert', pct: 92 },
       { name: 'MongoDB Aggregation', level: 'Expert', pct: 88 },
-      { name: 'SQL', level: 'Advanced', pct: 80 },
+      { name: 'SQL & MySQL', level: 'Advanced', pct: 86 },
+      { name: 'TypeORM (migrations)', level: 'Advanced', pct: 83 },
       { name: 'AWS EC2 & S3', level: 'Advanced', pct: 82 },
       { name: 'Firebase', level: 'Advanced', pct: 84 },
       { name: 'Docker', level: 'Advanced', pct: 80 },
       { name: 'PM2 & Vercel', level: 'Expert', pct: 90 },
+      { name: 'GitLab CI/CD', level: 'Advanced', pct: 80 },
     ],
   },
   {
@@ -81,7 +85,7 @@ const skillData = [
     skills: [
       { name: 'WHAPI (WhatsApp API)', level: 'Expert', pct: 93 },
       { name: 'Puppeteer', level: 'Expert', pct: 90 },
-      { name: 'Playwright', level: 'Advanced', pct: 84 },
+      { name: 'Playwright', level: 'Advanced', pct: 88 },
       { name: 'Google Sheets & Drive API', level: 'Expert', pct: 91 },
       { name: 'Programmable Search Engine', level: 'Expert', pct: 88 },
       { name: 'Google OAuth 2.0', level: 'Expert', pct: 87 },

@@ -31,7 +31,7 @@ const steps = [
   {
     num: '04',
     title: 'Testing & QA',
-    desc: 'Rigorous end-to-end testing across all layers — API, UI, auth flows, edge cases — zero bugs before launch.',
+    desc: 'Unit tests, end-to-end checks across API, UI and auth flows, and results reconciled against real source data before launch.',
     accent: '#f59e0b',
     accentDim: 'rgba(245,158,11,0.1)',
     accentBorder: 'rgba(245,158,11,0.25)',

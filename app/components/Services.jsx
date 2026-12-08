@@ -29,10 +29,11 @@ const services = [
     accent: '#ef0454',
     accentDim: 'rgba(239,4,84,0.1)',
     accentBorder: 'rgba(239,4,84,0.25)',
-    tags: ['Next.js', 'Node.js', 'MongoDB', 'AWS'],
+    tags: ['Next.js', 'NestJS', 'MySQL', 'MongoDB', 'AWS'],
     highlights: [
       'Server-side rendering & static generation with Next.js',
-      'RESTful APIs with Node.js + Express, deployed on AWS EC2',
+      'RESTful APIs with Node.js, Express and NestJS, deployed on AWS EC2',
+      'Data pipelines with cron jobs, BullMQ / Redis queues and SQL (MySQL + TypeORM)',
       'MongoDB schema design, indexing, and Atlas cloud setup',
       'JWT authentication, role-based access, and secure session handling',
       'Vercel & Docker deployments with CI/CD-ready structure',
@@ -117,7 +118,7 @@ const services = [
     highlights: [
       'Google Sheets & Drive sync with real-time data pipelines',
       'Automated WhatsApp messaging, reminders, and escalation flows',
-      'Puppeteer-based web scraping and content automation',
+      'Puppeteer / Playwright bots that log in, download and import data from portals with no API',
       'Scheduled CRON jobs for reports, invoices, and data processing',
       'OAuth 2.0 integrations with Google Workspace APIs',
     ],

@@ -15,10 +15,34 @@ import {
   Check,
   Zap,
   ShieldCheck,
+  Store,
 } from 'lucide-react';
 
 // ─── Project Data ─────────────────────────────────────────────────────────────
 const projects = [
+  {
+    id: 'restaurant-ops',
+    title: 'Restaurant Operations Hub',
+    category: 'Operations & Data Platform',
+    tagline: 'Live sales, labor, food cost and guest ratings for a 20-store restaurant franchise.',
+    year: '2026',
+    company: 'Rev9 Solutions (Contract)',
+    role: 'Full-Stack & AI Engineer',
+    stack: ['NestJS', 'Next.js', 'TypeScript', 'MySQL', 'TypeORM', 'AWS S3', 'BullMQ / Redis', 'Playwright', 'GitLab CI/CD'],
+    highlights: [
+      'Automated data pipelines reading POS sales, labor, schedule and food-cost files from AWS S3 several times a day, with cron jobs, queue workers and retries; every load is safe to re-run and picks up late vendor corrections',
+      'Playwright bots that log in to two guest-rating portals every morning to download speed, accuracy and customer-satisfaction data, with complaint drill-downs and Excel export',
+      'Performance views for sales, labor % and food & paper % against target and last year: live today, daily, weekly and by fiscal period, filtered by store and area director',
+      'Food cost analysis (weekly and period COGS, top 20 / bottom 10 items, daily count checks) rebuilt from the vendor\'s own report and matched to the cent',
+      'Payroll labor from file uploads, contract-staff add-ons and manual entries so every payroll dollar is covered, plus next-weeks scheduled labor planning',
+      'Daily GM, area director and owner emails, and role-based access where each user sees only their own stores',
+    ],
+    impact: 'Replaced weekly manual spreadsheets with accurate, automatic daily numbers and morning emails for every level, from store manager to owner.',
+    from: '#f97316',
+    to: '#c2410c',
+    glow: 'rgba(249,115,22,0.35)',
+    Icon: Store,
+  },
   {
     id: 'prisphere',
     title: 'Prisphere',

@@ -446,9 +446,10 @@ export default function AboutMe() {
             <p className="ab-desc">
               I'm Sufyan Amin — a Full-Stack & AI-Enabled Engineer with 3+ years of experience
               shipping scalable SaaS platforms, intelligent automation systems, and production-grade
-              AI products. From WhatsApp AI assistants to RAG-powered search engines and audit
-              intelligence platforms — I build end-to-end systems that solve real business problems
-              and cut manual operations to near zero.
+              AI products. From WhatsApp AI assistants and RAG-powered search engines to a
+              multi-store restaurant operations platform with automated data pipelines and daily
+              reporting — I build end-to-end systems that solve real business problems and cut
+              manual operations to near zero.
             </p>
 
             {/* Details */}
